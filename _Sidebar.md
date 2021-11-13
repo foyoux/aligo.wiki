@@ -1,10 +1,7 @@
-## [Home](https://github.com/foyoux/aligo/wiki#)
-1. [快速入门](https://github.com/foyoux/aligo/wiki#%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
-2. [基本功能](https://github.com/foyoux/aligo/wiki#%E5%9F%BA%E6%9C%AC%E5%8A%9F%E8%83%BD)
+**用Python连接阿里云盘**
 
-## [登录](https://github.com/foyoux/aligo/wiki/%E7%99%BB%E5%BD%95#)
-1. [扫描二维码](https://github.com/foyoux/aligo/wiki/%E7%99%BB%E5%BD%95#%E6%89%AB%E6%8F%8F%E4%BA%8C%E7%BB%B4%E7%A0%81)
-2. [refresh_token](https://github.com/foyoux/aligo/wiki/%E7%99%BB%E5%BD%95#refresh_token)
-    1. [获取 refresh_token](https://github.com/foyoux/aligo/wiki/%E7%99%BB%E5%BD%95#%E8%8E%B7%E5%8F%96-refresh_token)
-3. [多账户支持](https://github.com/foyoux/aligo/wiki/%E7%99%BB%E5%BD%95#%E5%A4%9A%E8%B4%A6%E6%88%B7%E6%94%AF%E6%8C%81)
-4. [补充说明](https://github.com/foyoux/aligo/wiki/%E7%99%BB%E5%BD%95#%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E)
+- [[Home]]
+- [[登录]]
+- [[自定义功能]]
+- [[获取简单信息]]
+- [[将对象转为 JSON]]
