@@ -100,7 +100,8 @@ if __name__ == '__main__':
 
 - `get_share_list`: 获取分享列表
 - 分享文件（夹）
-  - `share_file`: （批量）分享文件（夹）
+  - `share_file`: 分享文件（夹）
+  - `share_files`: （批量）分享文件（夹）
 - 取消分享文件（夹）
   - `cancel_share`: 取消分享
   - `batch_cancel_share`: 批量取消分享
