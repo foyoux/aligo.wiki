@@ -87,6 +87,9 @@ if __name__ == '__main__':
   - `get_path`: 获取文件（夹）路径信息
 
 
+### 在线解压缩
+- `archive_uncompress`：添加在线解压缩任务
+- `archive_status`：获取解压缩任务状态
 
 ### 收藏相关
 
