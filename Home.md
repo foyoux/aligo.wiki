@@ -171,6 +171,7 @@ if __name__ == '__main__':
 ### 其他
 
 - `sync_folder`: 文件夹同步
+- `list_my_drives`: List my drives.
 
 
 ### 在线解压缩
